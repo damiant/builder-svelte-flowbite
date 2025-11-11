@@ -1,7 +1,9 @@
 {
-    "repoIndexingConfig": {
-        "designSystems": [
-            "flowbite-svelte"
-        ]
-    }
+  "repoIndexingConfig": {
+    "designSystems": [
+      "flowbite-svelte"
+    ]
+  },
+  "command": "bunx bun run dev --  --port=4200",
+  "serverUrl": "http://localhost:4200"
 }

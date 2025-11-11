@@ -15,13 +15,13 @@
     "@types/node": "^24.10.0",
     "flowbite": "^3.1.2",
     "flowbite-svelte": "^1.26.0",
+    "flowbite-svelte-icons": "^3.0.0",
     "svelte": "^5.43.5",
     "svelte-check": "^4.3.3",
     "typescript": "~5.9.3",
     "vite": "^7.2.2"
   },
   "dependencies": {
-    "flowbite-svelte-icons": "^3.0.0",
     "tailwindcss": "^4.1.17"
   }
 }
